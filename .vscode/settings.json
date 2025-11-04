@@ -1,0 +1,6 @@
+{
+    "python.analysis.extraPaths": [
+        "./src/part2_bazy",
+        "./src/part2_bazy"
+    ]
+}
